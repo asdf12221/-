@@ -1,28 +1,19 @@
 <div align="center">
 
-# HRT ROS 2 作业合集
+# HRT 车队无人系统组纳新作业
 
-这里整理了规划、感知、建图、控制和 ROS 2 基础任务。
-每个作业都已展开为独立目录，源码和提交材料可以直接查看。
+<p>
+  <img src="assets/homework-meme.png" alt="等我写完了作业，我也要和你们一起玩" width="300">
+</p>
 
 </div>
 
-| 作业 | 内容 |
-| --- | --- |
-| [`01-planning`](01-planning) | 地图生成与 A* 路径规划 |
-| [`02-perception`](02-perception) | 仿真感知与安全检测 |
-| [`03-mapping`](03-mapping) | IMU / LiDAR 与坐标变换 |
-| [`04-control`](04-control) | 速度控制与状态模拟 |
-| [`05-ros2-basics`](05-ros2-basics) | ROS 2 发布订阅、launch 与 RViz2 |
+这里放的是 HRT 车队无人系统组的纳新作业，主要分为四个方向：
 
-每个目录都包含：
+- [规划](01-planning)：地图生成与 A* 路径规划
+- [感知](02-perception)：仿真感知与安全检测
+- [建图](03-mapping)：IMU、LiDAR 和坐标变换
+- [控制](04-control)：速度控制与状态模拟
 
-```text
-README.md      作业说明
-ros2_ws/       ROS 2 源码与配置
-submission/    答案、截图和演示材料
-```
-
-<p align="center">
-  <img src="assets/homework-meme.png" alt="等我写完了作业，我也要和你们一起玩" width="520">
-</p>
+每个方向都整理了对应的 ROS 2 源码、配置、作业说明和提交材料，进入目录
+即可查看。
