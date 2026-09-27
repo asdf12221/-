@@ -1,0 +1,6 @@
+# config/config.yaml
+
+ControllNode:
+  ros__parameters:
+    kp: 0.2
+    ki: 0.05

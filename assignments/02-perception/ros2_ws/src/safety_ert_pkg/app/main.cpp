@@ -1,0 +1,11 @@
+#include "safety_ert_pkg/safety_alert_node.hpp"
+#include "rclcpp/rclcpp.hpp"
+
+int main(int argc, char * argv[])
+{
+    rclcpp::init(argc, argv);
+    auto node = std::make_shared<safety_alert_node>();
+    rclcpp::spin(node);
+    rclcpp::shutdown();
+    return 0;
+}

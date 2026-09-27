@@ -1,0 +1,8 @@
+<library path="jsk_rviz_plugins_w">
+    <class name="jsk_rviz_plugins_w/BoundingBoxArray"
+        type="jsk::rviz_plugins::BoundingBoxArrayDisplay"
+        base_class_type="rviz_common::Display">
+    <description>Display jsk bounding boxes. </description>
+    <message_type>jsk_recognition_msgs/msg/BoundingBoxArray</message_type>
+    </class>
+</library>

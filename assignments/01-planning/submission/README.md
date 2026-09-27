@@ -1,0 +1,5 @@
+节点名叫map_generate_and_astar_node
+先colcon build
+再source
+然后ros2 run map_generate_and_astar_node map_generate_and_astar_node
+然后打开rviz2验收

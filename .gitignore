@@ -1,0 +1,16 @@
+# ROS 2 generated files
+**/build/
+**/install/
+**/log/
+**/.colcon/
+
+# Editor and platform metadata
+**/.vscode/
+**/.marscode/
+**/__pycache__/
+*.pyc
+
+# Local recordings and temporary outputs
+*.bag
+*.db3
+*.tmp
